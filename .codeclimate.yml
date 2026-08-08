@@ -1,5 +1,5 @@
 ---
-engines:
+plugins:
   duplication:
     enabled: true
     config:
@@ -7,8 +7,5 @@ engines:
       - javascript
   fixme:
     enabled: true
-ratings:
-  paths:
-  - src/*.js
-exclude_paths:
-- !src/*.js
+exclude_patterns:
+  - "src/*.js"
